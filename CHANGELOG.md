@@ -1,5 +1,23 @@
 # What's new in Nav8
 
+## 19.77
+_2026-11-28_
+
+### New
+- **Microsoft accounts:** Connect Microsoft 365 and Outlook.com accounts for mail, calendar, contacts and files. Word, Excel and PowerPoint editing now works for Microsoft accounts too.
+- **Sign in with Microsoft:** Create a Nav8 account without needing a Google account.
+- **Daily briefing:** Home now shows a briefing of what matters today: upcoming meetings, mail from people, WhatsApp messages waiting and project chats. Cards have actions, and Nav8 can read them aloud, one at a time.
+- **Briefing orb:** A floating desktop orb lets you know your briefing is ready. Click it to open Home and start playing it.
+- **Watching page:** A new page in the Hub where you can add watches from ready-made presets.
+### Improved
+- **Outlook everywhere:** Outlook accounts now work in Home, the Calendar and Inbox pages, meeting prep, and Inbox auto-done checks.
+- **Microsoft account settings:** Settings lists your connected Microsoft accounts, with Disconnect and Add another options.
+- **Inbox account bar:** The account bar now fits many accounts, showing short names with the rest under +N.
+- **Unified Inbox:** Account chips no longer clutter the contact pane, and the right pane has new ✦ Ask Nav8 shortcuts.
+- **Drive projects:** Drive projects now write notes instead of Google Docs, and the project page links to the team chat, files and links.
+### Fixed
+- **Project chats:** A chat with two folders of the same short name now reliably opens the project's folder.
+
 ## 19.76
 _2026-11-24_
 
