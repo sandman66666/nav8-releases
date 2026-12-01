@@ -1,5 +1,22 @@
 # What's new in Nav8
 
+## 19.78
+_2026-12-01_
+
+### New
+- Coding groups: a group can become a coding group, where its agent works in your project folder with a shell. Nav8 offers coding mode when you open a repo or ask to build software. Commit, push, deploy and install commands each ask for your approval first.
+- Nav8 for Apple TV: a Home screen with your briefing, what needs you, what's working and what's done. It follows your Mac's theme. Approvals on the TV are confirmed on your iPhone with Face ID, and the 4-digit TV PIN is gone.
+- Agents can now show an email in your Unified Inbox, and sending an email through an agent no longer leaves a stray draft behind.
+- Unified Inbox: meeting invites show whether you're free, you can share times when composing, and a thread saved as a note keeps its attachments.
+- A speaker icon appears on a tab that's playing sound, and on its group in the sidebar.
+### Improved
+- Long chats now compact on their own, with a one-line note when it happens.
+- Unified Inbox: Important now means people you trust and real mail from people, and Hebrew and other right-to-left mail displays and sends correctly.
+- Nav8 runs more smoothly, especially on slower Macs, with less background work and limits on background AI use.
+- Removed the page autofill dropdown, which could learn other people's details from forms.
+### Fixed
+- Pinned Slack and GitHub tiles no longer flash when you switch groups.
+
 ## 19.77
 _2026-11-28_
 
