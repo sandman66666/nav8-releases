@@ -1,5 +1,27 @@
 # What's new in Nav8
 
+## 19.79
+_2026-12-02_
+
+### New
+- Automations now has its own page in the sidebar, alongside Notifications. It lists everything Nav8 runs, including its own automations, and each one has its own chat.
+- Watchers get their own group in the Automations list and say what they are watching.
+- Automations open on their latest result, with result cards, ideas for new automations, and a filter to show updates only.
+- On iPhone, the bell now opens Notifications, with a separate Automations tab.
+- Apple TV has a new remote-first design with a single focus look, a scrollable chat, shortcuts, and Now Playing.
+- Coding groups always get a Project page and take you to it. Project setup also walks you through what to do next.
+### Improved
+- In coding groups, questions from terminal agents now go through the lead agent and come with buttons. The chat also shows how many agents are running.
+- Notifications now put approval cards waiting in any chat at the top of "Needs you".
+- The chat now tells you when it is idle, and an answer ends with its next step.
+- The Automations lists have a cleaner look, with no hard lines, lists that match the chat surface, and color-coded notifications.
+- The Drive card on the Project page now says whether it creates a new group or turns this chat into the project.
+- The builder bar is narrower than the message box, and the answer field centers its text.
+### Fixed
+- In Unified Inbox, a message you collapse now stays collapsed.
+- Each chat can have its own theme again, and switching to a chat applies its theme in one step.
+- Typing "convert this group" now converts the group in place, and "make this a coding group" now reaches the agent.
+
 ## 19.78
 _2026-12-01_
 
