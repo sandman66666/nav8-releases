@@ -1,5 +1,27 @@
 # What's new in Nav8
 
+## 19.80
+_2026-12-07_
+
+### New
+- **Powerpacks**: reusable, tailored packs you can open from a link. Each pack can have its own look, frame and views, a calendar view, notes created from a task, a Drive backup, and work pulled from its own online service. Packs can be set up through a guided import form and are listed under their own name in the side pane. Asana is now supported as a task system.
+- **Powerpacks marketplace** at pack.nav8.ai: browse a catalog with a full page for each pack, and open one with or without Nav8. Every submission is reviewed by Nav8 before it is approved.
+- **Brand themes**: Nav8 can design a theme from a company website, album, film or place by researching its real look, and shows the brand's logo in the sidebar. Five new built-in themes: Phosphor, Sunset Drive, Espresso, Risograph and Matcha.
+- **Use this Mac from chat**: the chat agent can operate your Mac once you turn on the "Use this Mac" option.
+- **Filtered Inbox and Calendar views**: open a tab of the Unified Inbox or Calendar narrowed to chosen accounts, domains or people.
+- **Guided first-run experience**: a welcome card and short tour, step-by-step setup with a progress bar, and tips that appear the first time a feature becomes useful.
+### Improved
+- WhatsApp on iPhone shows who is typing, and "typing…" now works both ways in Nav8's own client and in your self chat, staying on while the agent works.
+- Hebrew and Arabic now read right to left in chat question cards, message bubbles and notes.
+- Nav8 for Chrome 0.4.0 adds a floating bubble and briefing buttons.
+- Tabs from parked or phone-viewed chats now sleep to save memory, keeping Nav8 lighter.
+### Fixed
+- Wide designed emails on iPhone are scaled to fit instead of being cut off.
+- Chat History names chats for what they were about, including ones you never typed in.
+- A long unread mail thread opens its newest three messages instead of all of them.
+- Outlook calendar sync no longer stops at 250 events, and archiving an Outlook conversation moves only its Inbox messages.
+- Sending a WhatsApp message that is slow to confirm is reported as still sending, so nothing is sent twice.
+
 ## 19.79
 _2026-12-02_
 
