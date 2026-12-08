@@ -1,5 +1,22 @@
 # What's new in Nav8
 
+## 19.81
+_2026-12-08_
+
+### New
+- Task syncing with Asana, monday.com and ClickUp: ask the agent to sync at any time. Its task-list changes now go out within seconds, and changes made in those apps arrive within a minute.
+### Improved
+- Brand themes now match a brand's real look more closely, with better choices for background, tab and accent colors.
+- Powerpacks that only need to read are now locked to read-only access.
+- After you submit the form for a new Powerpack, you land on its page, which shows it as working while it's being built.
+- Older Powerpacks are now backed up to Drive too.
+- The More menu now always appears in the toolbar.
+- In guided choices, equal options now look equal, with only the final Skip shown lighter.
+### Fixed
+- Nav8 no longer reacts to its own replies in your WhatsApp self-chat.
+- Brand theme creation no longer treats a website it has read as unreadable.
+- Long status messages in the Studio now wrap properly.
+
 ## 19.80
 _2026-12-07_
 
