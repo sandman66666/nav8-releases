@@ -1,5 +1,22 @@
 # What's new in Nav8
 
+## 19.82
+_2026-12-11_
+
+### New
+- **Talk to Nav8:** Use live voice on your Mac, iPhone or the Chrome side panel, and Nav8 acts on your requests. Live voice runs on minutes, and you can buy more.
+- **Chat levels:** Choose Quick, Balanced, Smart or Genius for each chat, and set your default in Settings.
+- **Mail, Calendar and Notes in Chrome:** Open them from the Nav8 side panel.
+- **Email attachments:** Add or drop files in the Unified Inbox. You can also reply from any account, write in Hebrew and keep a draft docked.
+- **Meeting views:** Open a page for a single event, or see all your meetings with a person or company.
+### Improved
+- **Focused briefing:** See up to 10 recently changed items, with one card for the rest. Things you handle elsewhere now close on their own.
+- **Quieter notifications:** Nav8 notifies you twice and then stays silent. Watcher status now appears in your briefing and across your Macs, replacing the daily digest email.
+- **iPhone actions:** Approve with one tap and see when Nav8 is still working.
+### Fixed
+- Calendar hour labels now line up with the grid, and the Unified Inbox no longer shifts while you're reading it.
+- Briefing buttons on iPhone now respond to taps, and opening an item's chat in the Hub no longer shrinks the window.
+
 ## 19.81
 _2026-12-08_
 
