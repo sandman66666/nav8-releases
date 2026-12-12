@@ -1,5 +1,21 @@
 # What's new in Nav8
 
+## 19.83
+_2026-12-12_
+
+### New
+- Nav8 can now keep track of competitors and subscriptions for you, and receipts keep their prices.
+- Your knowledge is now in one place, organized into collections with a page for each thing.
+- Scheduled tasks can now use your notes and knowledge.
+- Voice now speaks the agent's reply after you hand it a job.
+### Improved
+- Voice asks for microphone access before it starts, and tells you plainly if there's no microphone.
+- Free voice minutes now count everywhere, and running out shows a notice.
+### Fixed
+- Connected apps you're already signed in to no longer show as needing sign-in.
+- Skipped task items are now mentioned only once.
+- Fully discounted voice packs are now credited to you.
+
 ## 19.82
 _2026-12-11_
 
