@@ -1,5 +1,22 @@
 # What's new in Nav8
 
+## 19.84
+_2026-12-13_
+
+### New
+- **Your own cloud Nav8:** Turn it on in your Mac's Settings, using the same account, and set up your agents there.
+- **Cloud on your iPhone:** Choose "Cloud" in the list of computers to sign in and pair with your cloud Nav8.
+- **Mail Home and Calendar Preview:** Mail now opens to a dashboard of what needs a reply or action, and Calendar opens with a preview of what's coming.
+- **More in cloud chat on Mac:** Use voice and starter cards, and create groups with the "+" button. Cloud voice time counts against your Mac's minutes.
+- **Call me back:** Voice now offers a "Call me back" option and keeps each call in its own chat.
+### Improved
+- **Sign-ins in the cloud:** Your app connections and the logins you opt in now carry over to your cloud, so scheduled tasks there can sign in.
+- **Clearer cloud settings:** You'll see one of three simple states and what to do next.
+- **Remote sign-in:** The sign-in panel on your Mac now works with AutoFill.
+### Fixed
+- Connect now re-pairs a saved cloud that has stopped responding.
+- Pressing Return in a live tab from your iPhone now confirms entries in Google Sheets.
+
 ## 19.83
 _2026-12-12_
 
