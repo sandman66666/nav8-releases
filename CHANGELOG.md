@@ -1,5 +1,18 @@
 # What's new in Nav8
 
+## 19.85
+_2026-12-14_
+
+### Improved
+- Powerpacks set up for WhatsApp customer groups now read the whole group conversation.
+- Every Powerpack now comes with listeners and a regular check-in, so it can respond to new activity and keep working on a schedule.
+- The Powerpack import form now opens as a tab in its chat instead of a window covering Nav8.
+- Long chats now load older messages a page at a time.
+- A task's skipped runs are now condensed into a single line in chat.
+- Cloud agent setup now confirms success with a single green line, without listing everything that was sent.
+### Fixed
+- Watchers no longer keep trying to read Gmail or Calendar for an account where Google has already refused access.
+
 ## 19.84
 _2026-12-13_
 
