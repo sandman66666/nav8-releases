@@ -1,5 +1,23 @@
 # What's new in Nav8
 
+## 19.86
+_2026-12-16_
+
+### New
+- Cloud sync: your groups, tabs, chats, tasks and each chat's recent history now sync through your account's cloud, and a synced task runs on only one computer.
+- Mark a chat as Synced, Local only or Cloud only. Cloud only tasks run on the cloud, and Nav8 tells you what your cloud has and what new tasks need.
+- A chat's files, including its project's, now sync across your computers. The later edit wins, and both versions are kept if they clash.
+- Link WhatsApp on the cloud with a QR code, and get a Google account onto your cloud with one tick.
+- Voice now works the app itself: spoken steps run together, replies appear on screen, and a voice pill sits next to the bell.
+- Agents can see any tab, even off screen, without moving your window.
+- Powerpacks are built in their own chat after a short interview, then tested and reviewed by Nav8 before you get them.
+- Nav8 for Windows is now available.
+### Improved
+- Screenshots no longer need Mac Screen Recording permission.
+- Apps you build are designed for their content and checked on screen before they're ready.
+### Fixed
+- Dozens of fixes across the Inbox, mail, notes, Google accounts, the bell count and relaunch behavior, including reopening in your last chat and reconnecting tabs.
+
 ## 19.85
 _2026-12-14_
 
