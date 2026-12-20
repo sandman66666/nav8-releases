@@ -1,5 +1,22 @@
 # What's new in Nav8
 
+## 19.87
+_2026-12-20_
+
+### New
+- **Do It by Voice (⌥Space):** plain commands run right away on your Mac, and anything bigger becomes a chat with the agent. Voice can also circle words on a page and write by hand.
+- **Follow-ups tracked for you:** Nav8 now keeps track of requests you send without being told to, and keeps watching for replies, including when none arrive.
+- **WhatsApp on Home and in Notes:** see a live WhatsApp view on Home and send a note from the note toolbar. Home, the sidebar and your Inbox now share the same order.
+### Improved
+- **Fewer interruptions:** only things you're waiting for, or that are waiting on you, now ring. Sign-in codes, your own bank transfers and mass notices no longer show as needing you.
+- **Updated web engine:** Nav8 moves to a newer browser engine with broader video and audio format support.
+- **Clearer agent control:** multi-step jobs show a plan first, plans that send something ask once up front, and Decline fully ends the job.
+### Fixed
+- Closing a tab with unsaved typing no longer crashes Nav8.
+- **Mail:** pressing Esc on a new message or reply now saves it to Gmail Drafts, redrafts replace the earlier draft, and opened messages stay as you left them.
+- **Projects:** repeating tasks come back with their next due date, and moved or trashed project folders are now reported instead of being used or rebuilt empty.
+- **AI setup:** new AI keys are tested before they're saved, and canceling an OpenAI sign-in no longer leaves it stuck on "Signing in…".
+
 ## 19.86
 _2026-12-16_
 
