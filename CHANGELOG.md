@@ -1,5 +1,22 @@
 # What's new in Nav8
 
+## 19.88
+_2026-12-22_
+
+### New
+- Link your computers on the same Nav8 account by typing a 6-digit code, or add your phone by scanning a QR code.
+- Open conversations and view screens from your other linked computers.
+- Your groups now stay the same across computers, with notes and a "View on" option. Syncing between computers doesn't require the cloud.
+- See who ran a task, choose where a new chat runs, and carry sign-ins between computers or sign in on the one you're using.
+### Improved
+- Cloud sync no longer uploads project files or large files. Projects live in Drive.
+- Do It by Voice acts as soon as you finish speaking and asks before handing a task to an agent. Its label now fits the text and no longer repeats what you said.
+- When a watcher can't run in the cloud yet, it now tells you what's needed.
+### Fixed
+- Do It by Voice now opens the app you name instead of starting a chat.
+- Cross View error messages now explain what went wrong.
+- Fixed problems with how the agent reads page content and screenshots.
+
 ## 19.87
 _2026-12-20_
 
