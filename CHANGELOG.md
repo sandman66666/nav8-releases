@@ -1,5 +1,36 @@
 # What's new in Nav8
 
+## 19.90
+_2026-12-24_
+
+### New
+- Share a chat as it is through a private link, and send updates to it.
+- Mail Auto archive rules: select mail, agree on what the rule shares, and archive matching messages now and as new ones arrive.
+### Improved
+- Powerpack pages now hold still like an app, and a run shows you its plan first.
+### Fixed
+- Syncing saves no longer stalls your typing.
+- Messages from your phone now go to the computer you're using.
+- A computer that leaves the cloud no longer keeps handling your phone's messages.
+- A tab showing a chat's page now opens on all your computers.
+
+## 19.89
+_2026-12-22_
+
+### New
+- Open models now lead Setup: a featured tile finds Ollama and LM Studio and connects a model in one click.
+- You can answer a paused question from any of your synced devices, and replies sent from your phone run on your main computer.
+- Pins now sync across devices, you can choose your main computer, and you can see sync progress.
+- You can now disconnect from the cloud in Settings > Cloud, which takes every joined computer off it together.
+- A new sync indicator stays in the sidebar so you can check sync status at a glance.
+### Improved
+- Installing a newer powerpack now updates the chats already using it.
+### Fixed
+- Sync no longer freezes the app or runs things twice, and computers can join in any order, with Sync and Try Again options.
+- A synced task turned on from another device now gets a fresh next run time, and answered questions clear from every device.
+- Computers that are already online are now offered your account's cloud, and Settings and the sidebar show the correct sync status.
+- Removed powerpacks no longer linger in Settings.
+
 ## 19.88
 _2026-12-22_
 
