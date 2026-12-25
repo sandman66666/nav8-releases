@@ -1,5 +1,23 @@
 # What's new in Nav8
 
+## 19.91
+_2026-12-25_
+
+### New
+- Pin a page beside the page area, and undock it to keep the tab in its chat.
+- Powerpacks on iPhone: activate one with a code from Ideas › Advanced and fill in its setup form in the chat.
+- Pack desk on your phone: see a powerpack's own page, and set, plan, and run it from there.
+- Apple TV catches up with powerpacks, the pack desk, and update cards in General.
+- Updates from your other chats now show up in General as cards you can Open or mark Done.
+- Powerpacks now own their page, and their chat no longer shows a Nav8 project page.
+- A redesigned iPhone experience: one bar, your desktop as the main view, and a more actionable chat.
+### Improved
+- Typing no longer freezes when background timers fire.
+- Always-on jobs now run only as often as their data changes.
+- The Project page never closes, and an address you type opens beside a note or page.
+### Fixed
+- Fixed a launch crash on 19.90 caused by a shared write during sync.
+
 ## 19.90
 _2026-12-24_
 
