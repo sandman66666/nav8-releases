@@ -1,5 +1,22 @@
 # What's new in Nav8
 
+## 19.92
+_2026-12-26_
+
+### New
+- Your iPhone can now join Nav8 with no computer to pick: it uses your Mac when available, or the cloud if not.
+- Apple TV now works with Nav8 too, including a filmstrip of pages and plan approvals.
+- Watch the agent work from your iPhone, with a live chat card and a filmstrip of the pages it visits.
+- Sign in with one tap from your phone.
+- Powerpacks can now print, start from a picture and open on your phone, including the new Print Studio pack for realistic, colored designs.
+- Voice on iPhone now follows your task, speaking progress as the agent works, and a waveform button appears in every chat.
+- Nav8 checks daily for newer versions of your Powerpacks and lets you know.
+### Improved
+- iPhone approvals show one clear card per task, with push notification buttons and a one-tap Approve option using Face ID. A yes now covers the work you asked for.
+- Deleting a synced chat on one computer now deletes it on all of them.
+### Fixed
+- New installs no longer ask for keychain access, and several other reported problems are resolved.
+
 ## 19.91
 _2026-12-25_
 
