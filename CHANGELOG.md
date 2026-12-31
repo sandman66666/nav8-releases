@@ -1,5 +1,22 @@
 # What's new in Nav8
 
+## 19.97
+_2026-12-31_
+
+### New
+- **Documents, Spreadsheets and Presentations:** Work with Office files and Google links in Nav8's own apps, and use Nav8 Do to ask for changes right where you're working, including figures from your other apps.
+- **Jobs:** Say yes once and Nav8 works through the whole list, keeping track of its steps and getting past many things that used to stop it.
+- **One Nav8 across your computers:** Tasks, briefings, chats and sign-ins work as one, tasks can be handed off between computers, and a paired iPhone reaches all of them.
+- **Do It by Voice:** Speak a request and Nav8 can carry it out on your screen, including filling fields and pressing buttons in other apps.
+- **Powerpacks:** Add ready-made toolkits, including eight for marketing, or make your own copy of one and tailor it.
+- **Passwords and sign-ins:** A new password manager keeps your logins, and Nav8 can handle sign-in codes while you're away.
+- **Add to Dock:** Turn a tab, pinned site or pinned app into its own Dock app.
+### Improved
+- **Connected apps:** HeyGen, Canva and Figma join the lineup, and long lists and answers from apps like ClickUp now come through in full.
+### Fixed
+- **Sync:** New messages show up right away, deleted chats stay deleted, and interrupted copies no longer leave files out.
+- **Mail:** Drafting a second reply no longer deletes another draft, and replies to names containing commas now send properly in Gmail.
+
 ## 19.92
 _2026-12-26_
 
